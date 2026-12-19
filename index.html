@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A little corner of the internet for Your Name." />
+  <meta name="theme-color" content="#101522" />
+  <title>Your Name — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Your Name home"><span class="brand-mark">✳</span> yourname<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR NEW OPPORTUNITIES</p>
+        <h1>Hey, I’m <span class="accent-text">Your Name.</span><br />I make things<br class="mobile-break" /> for the web.</h1>
+        <p class="hero-description">I’m a curious person who enjoys turning ideas into useful, thoughtful digital experiences. This is my little space on the internet.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract shapes" role="img">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <div class="art-star star-one">✳</div>
+        <div class="art-star star-two">✦</div>
+        <div class="art-label">MADE WITH<br />CURIOSITY<span>™</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h2>Good work starts<br />with <span class="accent-text">curiosity.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="large-copy">I believe the best things are made with a mix of creativity, care, and a willingness to keep learning.</p>
+          <p>Currently, I’m exploring new ideas, building my skills, and working on projects that make everyday life a little better. Add a few details about yourself here so visitors can get to know you.</p>
+          <div class="quick-facts">
+            <div><span class="fact-label">BASED IN</span><strong>Your City</strong></div>
+            <div><span class="fact-label">FOCUS</span><strong>Design & Development</strong></div>
+            <div><span class="fact-label">CURRENTLY</span><strong>Learning something new</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / SELECTED PROJECTS</p>
+            <h2>A few things<br />I’ve <span class="accent-text">put together.</span></h2>
+          </div>
+          <p class="section-note">A small collection of projects, experiments, and ideas. Replace these examples with your own work.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-violet">
+            <div class="project-visual visual-dashboard">
+              <div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-sidebar"></div><div class="mock-main"><div class="mock-line"></div><div class="mock-line short"></div><div class="mock-chart"><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div></div>
+              <span class="visual-number">01</span>
+            </div>
+            <div class="project-info"><div><h3>Project One</h3><p>A short description of what you built and why.</p></div><span class="project-arrow">↗</span></div>
+            <div class="project-tags"><span>WEB DESIGN</span><span>2026</span></div>
+          </article>
+          <article class="project-card project-orange">
+            <div class="project-visual visual-type">
+              <div class="type-poster"><span>MAKE<br />IT <i>HAPPEN</i><span class="poster-spark">✳</span></span><small>A CREATIVE EXPERIMENT — 002</small></div>
+              <span class="visual-number">02</span>
+            </div>
+            <div class="project-info"><div><h3>Project Two</h3><p>Share a second project, experiment, or side quest.</p></div><span class="project-arrow">↗</span></div>
+            <div class="project-tags"><span>BRANDING</span><span>2025</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">03 / YOUR TURN</p>
+        <h2>Have a good one<br />in <span class="accent-text">mind?</span></h2>
+        <p class="contact-copy">I’d love to hear what you’re working on. Send me a message and let’s see where the conversation goes.</p>
+        <a class="button button-light" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-decoration" aria-hidden="true">✳</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">✳</span> yourname<span class="brand-dot">.</span></a>
+      <p>Designed with curiosity. © <span id="year"></span> Your Name</p>
+      <div class="social-links"><a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
